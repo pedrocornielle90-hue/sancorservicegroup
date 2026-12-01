@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /equipo/
+Sitemap: https://sancorservicegroup.com/sitemap.xml
